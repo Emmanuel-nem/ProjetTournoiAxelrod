@@ -1,3 +1,31 @@
+Ecrire le jeu, la population (agents avec leurs règles et couleur de départ) la formation des paires, les gains 
+(simplement +1 si match et 0 sinon) et la mémoire
+
+Au moins 2 règles dont la plus forte récompense cumulée
+
+Mesurer un nb de tour minimal : plusieurs parties avec des répartions différentes des règles (100%, 50/50, 25/25/25/25
+etc) / différentes couleurs de départ / différent nombre d'agents 
+/ "memory restarts" (page 215 du livre de wooldridge) : https://uranos.ch/research/references/Wooldridge_2001/TLTK.pdf
+
+question..
+
+
+Etape 2 : ajouter 2 règles
+tester celles qui réussissent le + vite, et celles qui le font le plus souvent (moins d'échecs)
+1- communication sur échec
+2- changer de couleur à chaque échec
+
+Etape 3
+on verra
+
+
+
+
+
+
+
+
+
 5 stratégies, qui chacune doivent affronter les 4 autres sur 5 parties de 200 tours
 ALL-D, RANDOM, TIT-FOR-TAT, TESTER et JOSS
             j joue C j joue D
