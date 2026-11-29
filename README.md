@@ -1,4 +1,8 @@
 # ProjetTournoiAxelrod
-Projet de Master 1 Imagine - HAI716 Programmation par agent : Tournoi d'Axelrod
+Projet de Master 1 Imagine - HAI716 Programmation par agent
 
-```commande : python main.py```
+Partie 1 : Tournoi d'Axelrod
+```commande : python tournoiAxelrod/main.py```
+
+Partie 2 : Jeu du tee-shirt
+```commande : python jeutshirt/main.py```

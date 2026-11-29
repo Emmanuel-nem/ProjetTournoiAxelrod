@@ -1,7 +1,7 @@
 Ecrire le jeu, la population (agents avec leurs règles et couleur de départ) la formation des paires, les gains 
 (simplement +1 si match et 0 sinon) et la mémoire
 
-Au moins 2 règles dont la plus forte récompense cumulée
+Au moins 2 règles dont la plus forte récompense cumulée (+ majorité simple pour tester la diff ?)
 
 Mesurer un nb de tour minimal : plusieurs parties avec des répartions différentes des règles (100%, 50/50, 25/25/25/25
 etc) / différentes couleurs de départ / différent nombre d'agents 
