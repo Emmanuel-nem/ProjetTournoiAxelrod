@@ -15,7 +15,9 @@ class plus_forte_rec:
         elif (self.score_r < self.score_b):
             return "B"
         else:
-            return(self.couleur)
+            if(self.couleur == "R"):
+                return "B"
+            else: return "R"
     
     def memoriser(self, couleur_vue, score_tour, couleur_choisie):
         if(couleur_choisie == "R"):

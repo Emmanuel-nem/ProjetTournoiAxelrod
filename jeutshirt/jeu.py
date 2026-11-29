@@ -18,12 +18,12 @@ class jeu:
             agent1.memoriser(choix_a2, 0, choix_a1)
             agent2.memoriser(choix_a1, 0, choix_a2)
     
-    def partie(self):
-        for j in range(10):
+    def partie(self, nb_agents):
+        for j in range(int(nb_agents/2)):
             self.agents.append(majo_simple())
             self.agents.append(plus_forte_rec())
             
-        tour_max = 300
+        tour_max = 1500
         tour_j = 0
         couleur_unique = False
         while(tour_j < tour_max and couleur_unique == False):
